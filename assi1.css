@@ -1,0 +1,154 @@
+
+        *{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#e9ecef;
+}
+
+.container{
+    width:95%;
+    margin:20px auto;
+    background:white;
+}
+
+/* Navbar */
+
+.navbar{
+    height:70px;
+    background:white;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:0 50px;
+}
+
+.logo{
+    font-size:22px;
+    font-weight:600;
+    color:#333;
+}
+
+.signup-btn{
+    background:#0d6efd;
+    color:white;
+    border:none;
+    padding:12px 25px;
+    border-radius:5px;
+    cursor:pointer;
+    font-size:16px;
+}
+
+/* Hero Section */
+
+.hero{
+    height:470px;
+    background-image:
+    linear-gradient(rgba(0,0,0,0.35),rgba(0,0,0,0.35)),
+    url("https://www.easysim.global/img/1dc10c57-d205-49cf-bd8e-7dd12f71331d/uae-the-palm-jumeirah.webp?fm=webp&q=80&auto=compress%2Cformat&fit=min&crop=1920%2C1280%2C0%2C0");
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.overlay{
+    text-align:center;
+}
+
+.overlay h1{
+    color:white;
+    font-size:55px;
+    font-weight:700;
+    margin-bottom:40px;
+}
+
+.email-box{
+    display:flex;
+    justify-content:center;
+}
+
+.email-box input{
+    width:500px;
+    padding:18px;
+    border:none;
+    outline:none;
+    font-size:18px;
+    border-radius:5px 0 0 5px;
+}
+
+.email-box button{
+    padding:18px 35px;
+    border:none;
+    background:#0d6efd;
+    color:white;
+    font-size:18px;
+    cursor:pointer;
+    border-radius:0 5px 5px 0;
+}
+
+/* Features */
+
+.features{
+    padding:80px 40px;
+    display:flex;
+    justify-content:space-around;
+    text-align:center;
+    background:white;
+}
+
+.feature{
+    width:300px;
+}
+
+.feature i{
+    font-size:60px;
+    color:#0d6efd;
+    margin-bottom:25px;
+}
+
+.feature h2{
+    margin-bottom:15px;
+    color:#212529;
+}
+
+.feature p{
+    color:#6c757d;
+    line-height:1.6;
+    font-size:18px;
+}
+
+/* Responsive */
+
+@media(max-width:768px){
+
+    .overlay h1{
+        font-size:35px;
+    }
+
+    .email-box{
+        flex-direction:column;
+        align-items:center;
+        gap:10px;
+    }
+
+    .email-box input{
+        width:90%;
+        border-radius:5px;
+    }
+
+    .email-box button{
+        border-radius:5px;
+    }
+
+    .features{
+        flex-direction:column;
+        align-items:center;
+        gap:50px;
+    }
+}
